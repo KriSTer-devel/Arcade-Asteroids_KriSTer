@@ -1,0 +1,23 @@
+{
+  "core_id": "asteroids",
+  "krister_repo": "https://github.com/KriSTer-devel/Arcade-Asteroids_KriSTer",
+  "name": "Asteroids",
+  "category": "Arcade",
+  "upstream_repo": "https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer.git",
+  "upstream_commit": "0f1369fa18cd3522ff60b0471358134e4fb0bdfc",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_asteroids_kv260.tcl",
+  "rtl_file_count": 4,
+  "pll": {
+    "vco_mhz": 900.0,
+    "err_pct": 0.04,
+    "mult_f": 18.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 74.375,
+    "clk1_divide": 128,
+    "clk2_divide": 7
+  },
+  "verification_status": "CONVERTED + PLL FIXED (pending Vivado .bit.bin + morning KV260 HDMI test)",
+  "hdmi_status": "12.101/6.050/128.571MHz PLL (0.04% err, div2+BUFG), ioctl_upload_index & ADC_BUS fixed"
+}
